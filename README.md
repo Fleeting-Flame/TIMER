@@ -1,16 +1,17 @@
-# TIMER
+# Timer / 倒计时
 
-# The Great Still Timer / 静境倒计时
+一款横屏极简暗黑风全屏倒计时安卓应用，最大支持 **23:59:59**。  
+界面采用纯黑背景、顶部 `THE GREAT STILL` 标题与两侧霓虹大脑图标、超大白色倒计时数字，适合专注、冥想、学习或会议计时。
 
-一款仿原图风格的横屏极简全屏倒计时安卓应用，最大支持 **23:59:59**。  
-A minimalist full-screen landscape countdown timer for Android, max duration **23:59:59**.
+A minimalist dark full-screen landscape countdown timer for Android, max duration **23:59:59**.  
+Featuring a pure black background, a `THE GREAT STILL` header flanked by neon brain icons, and extra-large white countdown digits—ideal for focus, meditation, study, or meeting timers.
 
 ---
 
 ## 中文说明
 
 ### 功能特点
-- 强制横屏全屏、纯黑背景，适合专注、冥想、学习或会议计时
+- 强制横屏全屏、纯黑背景，界面简洁无多余按钮
 - 顶部显示 `THE GREAT STILL` 与两侧霓虹大脑图标
 - 超大白色数字倒计时，自动适配屏幕宽度
 - 最大倒计时时长：`23:59:59`
@@ -42,7 +43,7 @@ A minimalist full-screen landscape countdown timer for Android, max duration **2
 ## English Guide
 
 ### Features
-- Forced landscape full-screen, pure black background, ideal for focus, meditation, study, or meeting timers
+- Forced landscape full-screen with a pure black background and clean UI
 - Top title `THE GREAT STILL` flanked by neon brain icons
 - Extra-large white countdown digits, auto-fit to screen width
 - Max countdown duration: `23:59:59`
